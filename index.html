@@ -1,41 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Confused But Not Lost</title>
-</head>
-<body style="font-family: Arial; background:#0f172a; color:white; text-align:center;">
+welcome my confused but not lost book 
+intro content 
+"yeh book perfect logon ke liye nhi hai yeh un logon ke liye haain jo toot rhe hain,confuse hain ya khud ko samjhne ki koshish kar rhe hai".
 
-<h1>Confused But Not Lost ✨</h1>
+kabhi kabhi life itni heavy lagti hai ki samjh hi nhi aata kya sahi hain or kya galat.....
+fake friends,family pressere,overthinking,past ki yaadein-sab ek dimag me chal raha hota hai.....
 
-<h3>Add New Topic</h3>
-<input id="title" placeholder="Title"><br><br>
-<textarea id="content" placeholder="Write..." rows="5" cols="30"></textarea><br><br>
-<button onclick="addPost()">Publish</button>
+main bhi unhi logon main se ek hu isliye maine yeh likhna start kiya..... perfect honeke liye nhi, real hone ke liye....
 
-<h3>Your Topics</h3>
-<div id="posts"></div>
+agar tum yeh padh rhe ho toh ek baat yaad rakhna tum akele nhi ho sayad yeh word tumhari life change na kare turant...per sayad ek chota sa himmat de de 
+aur kabhi kabhi... wahi kaafi hota hai...
+thank you for reading my thoughts "i hope you liked my thoughts. if you did please comment and share"
 
-<script>
-function addPost() {
-  let title = document.getElementById("title").value;
-  let content = document.getElementById("content").value;
 
-  if(title=="" || content==""){
-    alert("Fill all fields");
-    return;
-  }
-
-  let post = document.createElement("div");
-  post.innerHTML = "<h2>"+title+"</h2><p>"+content+"</p><hr>";
-
-  document.getElementById("posts").prepend(post);
-
-  document.getElementById("title").value="";
-  document.getElementById("content").value="";
-}
-</script>
-
-</body>
-</html>
