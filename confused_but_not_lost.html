@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confused But Not Lost</title>
+</head>
+<body style="font-family: Arial; background:#0f172a; color:white; text-align:center;">
+
+<h1>Confused But Not Lost ✨</h1>
+
+<h3>Add New Topic</h3>
+<input id="title" placeholder="Title"><br><br>
+<textarea id="content" placeholder="Write..." rows="5" cols="30"></textarea><br><br>
+<button onclick="addPost()">Publish</button>
+
+<h3>Your Topics</h3>
+<div id="posts"></div>
+
+<script>
+function addPost() {
+  let title = document.getElementById("title").value;
+  let content = document.getElementById("content").value;
+
+  if(title=="" || content==""){
+    alert("Fill all fields");
+    return;
+  }
+
+  let post = document.createElement("div");
+  post.innerHTML = "<h2>"+title+"</h2><p>"+content+"</p><hr>";
+
+  document.getElementById("posts").prepend(post);
+
+  document.getElementById("title").value="";
+  document.getElementById("content").value="";
+}
+</script>
+
+</body>
+</html>
